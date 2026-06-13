@@ -13,12 +13,19 @@ export default function Hero() {
   return (
     <section id="top" className={`hero${loaded ? " is-loaded" : ""}`}>
       <div className="hero__media">
-        {/*
-          Placeholder still with a slow cinematic pan. To restore full motion,
-          drop a looping file at /video/hero.mp4 and wrap this image in:
-          <video autoPlay muted loop playsInline poster="/img/hero.jpg"> ... </video>
-        */}
-        <img className="hero__img" src="/img/hero.jpg" alt="A pair of hand-engraved bespoke sporting guns" />
+        {/* Background film. Replace /public/video/hero.mp4 to swap the footage. */}
+        <video
+          className="hero__video"
+          autoPlay
+          muted
+          loop
+          playsInline
+          poster="/img/hero.jpg"
+          preload="auto"
+          aria-label="Bespoke sporting guns being hand-finished"
+        >
+          <source src="/video/hero.mp4" type="video/mp4" />
+        </video>
         <div className="hero__grain" aria-hidden />
         <div className="hero__veil" aria-hidden />
       </div>

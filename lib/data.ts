@@ -10,6 +10,7 @@ export const BRAND = {
 
 export type NavItem = { label: string; href: string };
 
+// Footer "Explore" column
 export const NAV: NavItem[] = [
   { label: "Shop", href: "#collection" },
   { label: "Shooting Grounds", href: "#grounds" },
@@ -18,6 +19,43 @@ export const NAV: NavItem[] = [
   { label: "Locations", href: "#locations" },
   { label: "Events", href: "#events" },
   { label: "Contact", href: "#contact" },
+];
+
+// Full-screen mega-menu. Categories with `groups` expand a sub-column panel.
+// Sub-links and pages we don't build resolve to "#" (inert placeholders).
+export type MenuGroup = { heading: string; items: string[] };
+export type MenuCategory = { label: string; href: string; groups?: MenuGroup[] };
+
+export const MENU: MenuCategory[] = [
+  { label: "Heritage", href: "#heritage" },
+  {
+    label: "Guns & Rifles",
+    href: "#top",
+    groups: [
+      {
+        heading: "Shotguns",
+        items: [
+          "The Sovereign Side-by-Side",
+          "The Sovereign Over-&-Under",
+          "The Marque Over-&-Under",
+          "The Covert Side-by-Side",
+        ],
+      },
+      {
+        heading: "Rifles",
+        items: ["The Sovereign Double Rifle", "The Takedown Magazine Rifle"],
+      },
+      { heading: "In Stock", items: ["New & Pre-Owned"] },
+    ],
+  },
+  { label: "Gunrooms", href: "#locations" },
+  { label: "Shooting Grounds", href: "#grounds" },
+  { label: "Sporting Agency", href: "#agency" },
+  { label: "Pelham Editions", href: "#collection" },
+  { label: "News", href: "#" },
+  { label: "The Reading Room", href: "#" },
+  { label: "Events", href: "#events" },
+  { label: "Shop", href: "#collection" },
 ];
 
 export type Feature = {
