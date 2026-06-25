@@ -159,18 +159,7 @@ export default function Header() {
               <Wordmark className="mega__word" />
             </div>
             <div className="mega__media">
-              <video
-                className="mega__video"
-                autoPlay
-                muted
-                loop
-                playsInline
-                poster="/img/hero.jpg"
-                preload="auto"
-                aria-hidden
-              >
-                <source src="/video/hero.mp4" type="video/mp4" />
-              </video>
+              <img className="mega__image" src="/img/hero.jpg" alt="" aria-hidden="true" />
               <div className="mega__veil" aria-hidden />
               <p className="mega__tag">
                 The finest expression of the <em>field</em>.

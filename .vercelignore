@@ -1,0 +1,7 @@
+source-assets/
+pelham-*-contact.jpg
+pelham-imagegen-start.txt
+pelham-local-*.png
+pelham-prod-*.png
+*.log
+*.pid

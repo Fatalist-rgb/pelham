@@ -8,5 +8,10 @@ next-env.d.ts
 .env*
 .DS_Store
 /_imggen
-
-.vercel
+/source-assets/
+/pelham-*-contact.jpg
+/pelham-imagegen-start.txt
+/pelham-local-*.png
+/pelham-prod-*.png
+*.log
+*.pid
