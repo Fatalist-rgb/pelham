@@ -25,7 +25,7 @@ const DESC =
   "Pelham is a heritage British gunmaker — bespoke guns, country tailoring and unforgettable sporting days, handcrafted since 1851. Gunrooms in London and Dallas.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://pelham.vercel.app"),
+  metadataBase: new URL("https://pelham-omega.vercel.app"),
   title: TITLE,
   description: DESC,
   applicationName: "Pelham",
